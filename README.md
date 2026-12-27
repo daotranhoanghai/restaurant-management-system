@@ -1,8 +1,9 @@
 # HỆ THỐNG QUẢN LÝ NHÀ HÀNG THỰC TẾ (RESTAURANT MANAGEMENT SYSTEM)
 
 > **Học phần:** Nhập môn Công nghệ Phần mềm (IT3180) — Trường CNTT&TT, Đại học Bách khoa Hà Nội  
-> **Tác giả:** Đào Trần Hoàng Hải — `202416190`  
-> **Phương pháp phát triển:** Agile / Scrum (4 Sprint — 8 tuần)  
+> **Tác giả:** Đào Trần Hoàng Hải — `202416190`
+> **Giảng viên hướng dẫn:** Nguyễn Hữu Đức
+> **Phương pháp phát triển:** Agile / Scrum (4 Sprint)  
 > **Mô hình kiến trúc:** Modular Monolith phân tầng (Controller – Service – Domain – Repository) + Event-Driven (WebSocket STOMP)  
 > **Phiên bản phát hành hiện tại:** `v1.1.0` *(Pre-Demo Hardening Release trên nền Baseline `BL-05`)*
 
@@ -117,10 +118,3 @@ npm test
 ```
 
 Báo cáo JaCoCo được tạo tại `backend/target/site/jacoco/`.
-
----
-
-**Tác giả:** Đào Trần Hoàng Hải  
-**MSSV:** `202416190`  
-**Repository:** [restaurant-management-system](https://github.com/daotranhoanghai/restaurant-management-system)  
-**Phiên bản:** `v1.1.0`
