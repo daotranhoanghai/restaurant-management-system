@@ -1,0 +1,97 @@
+# ==========================================
+# 1. Java & Build Tools (Maven / Gradle)
+# ==========================================
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Python venv
+.venv/
+venv/
+
+# ==========================================
+# 2. Frontend / Node.js (POS Web App, KDS)
+# ==========================================
+node_modules/
+dist/
+build/
+.npm
+.yarn/
+*.log*
+
+# ==========================================
+# 3. Environment & Security
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# ==========================================
+# 4. IDEs & Editors
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+
+# Visual Studio Code
+.vscode/
+
+# ==========================================
+# 5. OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# ==========================================
+# 6. Local Course Materials & Heavy Binaries (Excluded from SCM)
+# ==========================================
+Slide/
+Tài liệu/
+docs/05-presentations/Restaurant Management System.pdf
+docs/05-presentations/slides/main.pdf
+docs/05-presentations/slides/*.aux
+docs/05-presentations/slides/*.log
+docs/05-presentations/slides/*.nav
+docs/05-presentations/slides/*.out
+docs/05-presentations/slides/*.snm
+docs/05-presentations/slides/*.toc
+docs/05-presentations/slides/*.vrb
+docs/06-*/
+.agents/
+*.bak
