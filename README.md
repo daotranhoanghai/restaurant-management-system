@@ -55,7 +55,7 @@ restaurant-management-system/
 │   ├── 02-requirements/                  # SRS v1.0 (FR, NFR, UC, DFD, Sequence, FSM, ERD, RTM)
 │   ├── 03-design/                        # SDD v1.0, 4 ADRs, DDL schema.sql, seed.sql, UI/UX
 │   ├── 04-testing-qa/                    # STP v1.0, CFG, JaCoCo, 45 TCs, Maintenance Log
-│   └── 05-presentations/                 # Báo cáo BTL, ảnh E2E và Defense Playbook
+│   └── 05-presentations/                 # Báo cáo, ảnh E2E và Defense Playbook
 ├── docker-compose.yml                    # Triển khai PostgreSQL + Backend + Frontend
 ├── .env.example                          # Mẫu biến môi trường
 ├── CHANGELOG.md                          # Lịch sử phát triển qua 5 Baseline
